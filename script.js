@@ -19,7 +19,7 @@ buttons.forEach(button => {
             try {
                 let result = eval(string);
                 input.value = result;
-                string = result.toString(); // IMPORTANT FIX
+                string = result.toString(); 
             } catch (error) {
                 input.value = "Error";
                 string = "";
